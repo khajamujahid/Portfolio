@@ -1,48 +1,23 @@
-# Hi, I'm Khaja Mujahiddin
+# Khaja Mujahiddin Mohammed
 
-**Senior Data Engineer | 5+ Years of Experience | Azure & AWS Lakehouse Architect** M.S. Data Science (University of New Haven) 
-CT, USA | [LinkedIn](https://www.linkedin.com/in/khaja-muj-76b529410) | [Portfolio](https://portfolio-one-theta-71.vercel.app) | [Email](mailto:khajamujahiddin@gmail.com)
+**Agentic AI Engineer** · Generative AI, multi-agent workflows, RAG, Python, FastAPI, Databricks
 
-## About
-Senior-level data engineer currently at **Optum**, designing scalable analytics platforms and machine-learning pipelines across healthcare, telecom, and retail.
-Actively applying for **Data Engineer / Data Analyst / Machine Learning Engineer** roles.  
-Hands-on with:
-- Real-time AWS pipelines (Kinesis → Glue → Lambda) – Current Contract role
-- Production Power BI dashboards (8–10 dashboards, 50+ users) – part-time role
-- End-to-end academic projects (customer segmentation, sales analytics, real-time intelligence)
+M.S. Data Science, University of New Haven (Aug 2023 – May 2025) · New Haven, CT
 
-**Core Achievements:**
-- Architected Medallion Lakehouse architectures on Azure & AWS.
-- Automated feature-engineering pipelines, cutting data-prep latency by 30%.
-- Deployed production-grade NLP (Whisper) and predictive models.
+[Portfolio](https://portfolio-one-theta-71.vercel.app) · [LinkedIn](https://www.linkedin.com/in/khaja-muj-76b529410) · [GitHub](https://github.com/khajamujahid) · [Email](mailto:muhammedshoaib835@gmail.com)
 
-## Technical Skills
-- **Core:** Python, PySpark, SQL, NLP, Deep Learning, Transformer Models
-- **Data Engineering:** Apache Spark, Delta Lake, Medallion Architecture, ETL/ELT
-- **Cloud & Platforms:** Azure (Databricks, Synapse, ADLS Gen2), AWS (S3, Lambda, Glue, Athena)
-- **MLOps & BI:** Airflow, dbt, Docker, Power BI, Tableau
+## Experience
 
-## Featured Projects
-### 1. Real-Time Customer Segmentation (Capstone)
-AWS → PySpark → K-Means + PCA → Power BI  
-[Repo](https://github.com/khajamujahiddin/real-time-segmentation)
+- **Senior AI/ML Scientist** – Vanguard (Aug 2026 – Present)
+- **AI Software Engineer** – Optum (Jul 2025 – Jul 2026)
+- **Software Engineer** – Staples (Jan 2022 – Jul 2023)
+- **Software Engineer** – SRIK Consulting and Services (Aug 2019 – Dec 2021)
 
-### 2. AdventureWorks Sales Dashboard
-Power BI + SQL + DAX (YoY, drill-throughs, heatmaps)  
-[Repo](https://github.com/khajamujahiddin/adventureworks-dashboard)
+## KMC
 
-### 3. Multimodal Fake News Detection (Major Semester Project)
-Airflow + Hugging Face Transformers → 85% accuracy → Hugging Face Spaces  
-[Repo](https://github.com/khajamujahiddin/truthlens-multimodal)
-
-### 4. Microsoft Fabric Real-Time Intelligence
-KQL + Eventstream → Live Power BI dashboard  
-[Repo](https://github.com/khajamujahiddin/fabric-real-time)
-
-## Professional Experience
-- **Data Engineer** – Optum (Jul 2025 – Present)
-- **Jr. Data Engineer** – Staples (Oct 2021 – July 2023)
-- **PowerBI Developer** – SRIK Consulting and Services (Aug 2019 – Sep 2021)  
+Monthly SaaS for small stores: KMC POS (Android tablet), KMC Companion (owner app), KMC Driver (pizza delivery), and [KMC Provider](https://kmc-provider.vercel.app) (stores and licenses).
 
 ## Education
-- **M.S. Data Science** – University of New Haven (GPA 3.29)
+
+- **M.S. Data Science** – University of New Haven (Aug 2023 – May 2025)
+- **B.Tech, Computer Science** – May 2012

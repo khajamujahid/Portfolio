@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 
 export default function LiveLabs() {
   const [latency, setLatency] = useState(86);
-  const [auth, setAuth] = useState(99.7);
+  const [auth, setAuth] = useState(98.4);
   const [running, setRunning] = useState(false);
 
   useEffect(() => {
@@ -28,15 +28,14 @@ export default function LiveLabs() {
           Tiny live benches
         </h2>
         <p className="km-lede">
-          Playful meters inspired by Optum latency targets and Staples authorization
-          reliability — illustrative only, not production telemetry.
+          Two toy readouts generated in the browser. They are not production metrics.
         </p>
       </div>
 
       <div className="km-labs-grid">
         <article className="km-panel km-lab">
-          <h3>Kafka → API latency</h3>
-          <p>Pulse a synthetic downstream path toward the sub-100ms band.</p>
+          <h3>Synthetic stream</h3>
+          <p>A made-up latency needle. It wanders while the stream is running.</p>
           <div className="km-meter" aria-hidden="true">
             <span style={{ width: `${pct}%` }} />
           </div>
@@ -47,8 +46,8 @@ export default function LiveLabs() {
         </article>
 
         <article className="km-panel km-lab">
-          <h3>Auth success band</h3>
-          <p>Payment gateway reliability hovering near the 99.7% mark from Staples work.</p>
+          <h3>Synthetic uptime</h3>
+          <p>A made-up reliability needle. Nudge it if you want to see it move.</p>
           <p className="km-mono km-lab-readout">{auth.toFixed(2)}%</p>
           <button
             type="button"

@@ -14,7 +14,7 @@ export default function Experience() {
 
       <ol className="km-exp-list">
         {experience.map((job) => (
-          <li key={job.meta} className="km-exp-item">
+          <li key={`${job.company}-${job.years}`} className="km-exp-item">
             <div className="km-exp-top">
               <div>
                 <h3>{job.company}</h3>
@@ -22,11 +22,11 @@ export default function Experience() {
               </div>
               <p className="km-exp-meta">
                 <span className="km-mono">{job.years}</span>
-                <span>{job.location}</span>
+                {job.location ? <span>{job.location}</span> : null}
               </p>
             </div>
             <ul>
-              {job.bullets.slice(0, 3).map((line) => (
+              {job.bullets.map((line) => (
                 <li key={line}>{line}</li>
               ))}
             </ul>

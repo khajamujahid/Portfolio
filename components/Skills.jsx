@@ -1,21 +1,28 @@
-'use client';
-import dynamic from 'next/dynamic';
-import { motion } from 'framer-motion';
-import { skillsList } from '@/lib/data';
-const RadarChart = dynamic(()=>import('./RadarChart'), { ssr:false });
+"use client";
 
-export default function Skills(){
+import { skillsList } from "@/lib/data";
+
+export default function Skills() {
   return (
-    <section id="skills" className="section" aria-labelledby="skills-title">
-      <h2 id="skills-title">Skills</h2>
-      <div className="skills-grid">
-        <motion.div className="skills-list" initial={{opacity:0, y:20}} whileInView={{opacity:1, y:0}} viewport={{once:true}}>
-          <ul>{skillsList.map(s=>(<li key={s.cat}><strong>{s.cat}:</strong> {s.items.join(', ')}</li>))}</ul>
-        </motion.div>
-        <motion.div className="skills-chart" initial={{opacity:0, y:20}} whileInView={{opacity:1, y:0}} viewport={{once:true}}>
-          <div style={{background:'var(--card)', border:'1px solid var(--line)', borderRadius:16, padding:8}}><RadarChart/></div>
-        </motion.div>
+    <section className="km-skills" id="skills" aria-labelledby="km-skills-title">
+      <div className="km-section-head">
+        <p className="km-kicker">Skills</p>
+        <h2 id="km-skills-title" className="km-display">
+          What I build with
+        </h2>
       </div>
+      <ul className="km-skill-groups">
+        {skillsList.map((group) => (
+          <li key={group.cat} className="km-panel">
+            <h3>{group.cat}</h3>
+            <ul className="km-stack">
+              {group.items.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
+          </li>
+        ))}
+      </ul>
     </section>
   );
 }

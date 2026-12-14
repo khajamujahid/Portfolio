@@ -23,13 +23,13 @@ const mono = IBM_Plex_Mono({
 });
 
 export const metadata = {
-  title: "Khaja Mujahiddin Mohammed — Senior Software Engineer",
+  title: "Khaja Mujahiddin Mohammed — Agentic AI Engineer",
   description:
-    "Portfolio of Khaja Mujahiddin Mohammed — senior software engineer for backend and data platforms. Python, Java, TypeScript, Kafka, AWS, Kubernetes, RAG. Based in New Haven, CT.",
+    "Portfolio of Khaja Mujahiddin Mohammed, an agentic AI engineer in Queens, New York. Generative AI, multi-agent workflows, RAG, Python, FastAPI, and Databricks. KMC store software.",
   authors: [{ name: "Khaja Mujahiddin Mohammed" }],
   openGraph: {
     title: "Khaja Mujahiddin Mohammed",
-    description: "Senior Software Engineer · Backend & Data Platforms",
+    description: "Agentic AI Engineer · Generative AI, RAG, and multi-agent workflows",
     type: "website"
   }
 };

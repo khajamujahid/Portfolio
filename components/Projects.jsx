@@ -59,41 +59,68 @@ export default function Projects() {
           Projects
         </h2>
         <p className="km-lede">
-          Fifteen builds across backend platforms, RAG systems, computer vision, and
-          analytics. Click a row for the write-up and source.
+          KMC store software, agentic products, and earlier research and analytics
+          builds. Click a row for the write-up.
         </p>
         <p className="km-count km-mono">{String(projects.length).padStart(2, "0")} entries</p>
 
         <div className="km-preview-frame" aria-hidden="true">
-          {projects.map((item, i) => (
-            <img
-              key={item.title}
-              src={item.image}
-              alt=""
-              className={i === hover ? "is-on" : ""}
-            />
-          ))}
+          {projects.map((item, i) =>
+            item.image ? (
+              <img
+                key={item.title}
+                src={item.image}
+                alt=""
+                className={i === hover ? "is-on" : ""}
+              />
+            ) : (
+              <div
+                key={item.title}
+                className={`km-preview-fallback${i === hover ? " is-on" : ""}`}
+              >
+                <span>{item.title}</span>
+              </div>
+            )
+          )}
         </div>
       </div>
 
       <ul className="km-rows">
-        {projects.map((item, i) => (
-          <li key={item.title}>
-            <button
-              type="button"
-              className="km-row"
-              onClick={(e) => open(i, e)}
+        {projects.map((item, i) => {
+          const live = item.links.find((link) => link.live);
+          return (
+            <li
+              key={item.title}
               onMouseEnter={() => setHover(i)}
               onFocus={() => setHover(i)}
             >
-              <span className="km-row-left">
-                <span className="km-row-title">{item.title}</span>
-                {item.isNew && <span className="km-new">new</span>}
-              </span>
-              <span className="km-row-cat">{item.category}</span>
-            </button>
-          </li>
-        ))}
+              <div className="km-row">
+                <button
+                  type="button"
+                  className="km-row-hit"
+                  onClick={(e) => open(i, e)}
+                >
+                  <span className="km-row-left">
+                    <span className="km-row-title">{item.title}</span>
+                    {item.isNew && <span className="km-new">new</span>}
+                  </span>
+                  <span className="km-row-cat">{item.category}</span>
+                </button>
+                {live && (
+                  <a
+                    className="km-live"
+                    href={live.url}
+                    target="_blank"
+                    rel="noreferrer"
+                    onClick={(e) => e.stopPropagation()}
+                  >
+                    Live <span aria-hidden="true">↗</span>
+                  </a>
+                )}
+              </div>
+            </li>
+          );
+        })}
       </ul>
 
       <AnimatePresence>
@@ -121,7 +148,11 @@ export default function Projects() {
               <button type="button" className="km-close" onClick={() => setActive(null)}>
                 Close
               </button>
-              <img className="km-drawer-img" src={current.image} alt="" />
+              {current.image ? (
+                <img className="km-drawer-img" src={current.image} alt="" />
+              ) : (
+                <div className="km-drawer-fallback">{current.category}</div>
+              )}
               <p className="km-kicker">{current.category}</p>
               <h3 id={titleId}>{current.title}</h3>
               <p className="km-drawer-desc">{current.desc}</p>
@@ -133,13 +164,15 @@ export default function Projects() {
                   <li key={tag}>{tag}</li>
                 ))}
               </ul>
-              <div className="km-drawer-links">
-                {current.links.map((link) => (
-                  <a key={link.url} href={link.url} target="_blank" rel="noreferrer">
-                    → {link.label}
-                  </a>
-                ))}
-              </div>
+              {current.links.length > 0 && (
+                <div className="km-drawer-links">
+                  {current.links.map((link) => (
+                    <a key={link.url} href={link.url} target="_blank" rel="noreferrer">
+                      → {link.label}
+                    </a>
+                  ))}
+                </div>
+              )}
             </motion.aside>
           </motion.div>
         )}

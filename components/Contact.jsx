@@ -10,7 +10,7 @@ export default function Contact() {
         Let&apos;s compile something
       </h2>
       <p className="km-lede">
-        New Haven, CT. Open to backend, data-platform, and applied-ML conversations.
+        Queens, New York. Open to agentic AI, RAG, and applied ML conversations.
       </p>
 
       <a className="km-mail" href={`mailto:${contacts.email}`}>
@@ -31,13 +31,12 @@ export default function Contact() {
           </a>
         </li>
         <li>
-          <a href={`tel:${contacts.phone}`}>
-            <span className="km-kicker">Phone</span>
-            <span>{contacts.phoneDisplay}</span>
-          </a>
-        </li>
-        <li>
-          <a href={contacts.resume} target="_blank" rel="noreferrer">
+          <a
+            href={contacts.resume}
+            download="Khaja_Mujahiddin_Resume.pdf"
+            target="_blank"
+            rel="noreferrer"
+          >
             <span className="km-kicker">Résumé</span>
             <span>Download PDF</span>
           </a>
