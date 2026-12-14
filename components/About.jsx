@@ -8,22 +8,24 @@ export default function About() {
       <div className="km-about-story">
         <p className="km-kicker">About</p>
         <h2 id="km-about-title" className="km-display">
-          New Haven, systems, and a compiler nickname
+          New Haven, agents, and a compiler nickname
         </h2>
         <p>
-          I&apos;m Khaja Mujahiddin Mohammed — a senior software engineer for backend and
-          data platforms, based in New Haven, Connecticut. I like systems that stay
-          quiet when traffic spikes and pipelines that tell you the truth.
+          I&apos;m Khaja Mujahiddin Mohammed, an agentic AI engineer in New Haven,
+          Connecticut. I ship multi-agent workflows, governed RAG pipelines, and
+          tool-calling services that stay tied to their sources.
         </p>
         <p>
-          I earned an M.S. in Data Science at the University of New Haven after a
-          B.Tech in Hyderabad. These days I work at Optum on distributed ETL and
-          microservice platforms. Before that: B2B payments at Staples, then vehicle
-          telemetry for BMW Group through SRIK Consulting.
+          I earned an M.S. in Data Science at the University of New Haven, after a
+          B.Tech in Computer Science. I&apos;m a Senior AI/ML Scientist at Vanguard.
+          Before that: AI software for Optum Real, commerce APIs at Staples, and the
+          QePOS retail platform at SRIK Consulting and Services.
         </p>
         <p>
-          When a problem needs retrieval, I reach for RAG. When it needs throughput,
-          I reach for Kafka, Kubernetes, and a well-observed API.
+          I also build KMC, a monthly SaaS for small stores: a tablet point of sale,
+          an owner app, a delivery driver app, and an admin console for stores and
+          licenses. Python, FastAPI, LangGraph, and Databricks are the tools I reach
+          for first.
         </p>
       </div>
 

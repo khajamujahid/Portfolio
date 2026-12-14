@@ -8,6 +8,8 @@ import { contacts } from "@/lib/data";
 const LINKS = [
   { href: "#top", label: "Home" },
   { href: "#work", label: "Work" },
+  { href: "#experience", label: "Experience" },
+  { href: "#skills", label: "Skills" },
   { href: "#about", label: "About" },
   { href: "#contact", label: "Contact" }
 ];
@@ -97,7 +99,7 @@ export default function NavBar({ revealed }) {
 
   return (
     <motion.header
-      className="km-nav"
+      className={`km-nav${open ? " is-open" : ""}`}
       initial={false}
       animate={{
         opacity: revealed ? 1 : 0,

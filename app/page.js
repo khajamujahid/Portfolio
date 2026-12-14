@@ -7,6 +7,7 @@ import Hero from "@/components/Hero";
 import Projects from "@/components/Projects";
 import LiveLabs from "@/components/LiveLabs";
 import Experience from "@/components/Experience";
+import Skills from "@/components/Skills";
 import About from "@/components/About";
 import Contact from "@/components/Contact";
 import Cursor from "@/components/Cursor";
@@ -29,6 +30,7 @@ export default function HomePage() {
         <Projects />
         <LiveLabs />
         <Experience />
+        <Skills />
         <About />
         <Contact />
       </main>

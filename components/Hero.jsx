@@ -106,7 +106,7 @@ export default function Hero({ ready }) {
             initial="hidden"
             animate={show ? "show" : "hidden"}
           >
-            I am a senior software engineer · backend &amp; data platforms
+            I am an agentic AI engineer · generative AI, RAG, and multi-agent workflows
           </motion.p>
 
           <motion.ul

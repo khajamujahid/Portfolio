@@ -59,20 +59,29 @@ export default function Projects() {
           Projects
         </h2>
         <p className="km-lede">
-          Fifteen builds across backend platforms, RAG systems, computer vision, and
-          analytics. Click a row for the write-up and source.
+          KMC store software, agentic products, and earlier research and analytics
+          builds. Click a row for the write-up.
         </p>
         <p className="km-count km-mono">{String(projects.length).padStart(2, "0")} entries</p>
 
         <div className="km-preview-frame" aria-hidden="true">
-          {projects.map((item, i) => (
-            <img
-              key={item.title}
-              src={item.image}
-              alt=""
-              className={i === hover ? "is-on" : ""}
-            />
-          ))}
+          {projects.map((item, i) =>
+            item.image ? (
+              <img
+                key={item.title}
+                src={item.image}
+                alt=""
+                className={i === hover ? "is-on" : ""}
+              />
+            ) : (
+              <div
+                key={item.title}
+                className={`km-preview-fallback${i === hover ? " is-on" : ""}`}
+              >
+                <span>{item.title}</span>
+              </div>
+            )
+          )}
         </div>
       </div>
 
@@ -121,7 +130,11 @@ export default function Projects() {
               <button type="button" className="km-close" onClick={() => setActive(null)}>
                 Close
               </button>
-              <img className="km-drawer-img" src={current.image} alt="" />
+              {current.image ? (
+                <img className="km-drawer-img" src={current.image} alt="" />
+              ) : (
+                <div className="km-drawer-fallback">{current.category}</div>
+              )}
               <p className="km-kicker">{current.category}</p>
               <h3 id={titleId}>{current.title}</h3>
               <p className="km-drawer-desc">{current.desc}</p>
@@ -133,13 +146,15 @@ export default function Projects() {
                   <li key={tag}>{tag}</li>
                 ))}
               </ul>
-              <div className="km-drawer-links">
-                {current.links.map((link) => (
-                  <a key={link.url} href={link.url} target="_blank" rel="noreferrer">
-                    → {link.label}
-                  </a>
-                ))}
-              </div>
+              {current.links.length > 0 && (
+                <div className="km-drawer-links">
+                  {current.links.map((link) => (
+                    <a key={link.url} href={link.url} target="_blank" rel="noreferrer">
+                      → {link.label}
+                    </a>
+                  ))}
+                </div>
+              )}
             </motion.aside>
           </motion.div>
         )}

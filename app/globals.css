@@ -320,7 +320,16 @@ html[data-theme="dark"] .km-nav {
   mix-blend-mode: difference;
 }
 
+.km-nav.is-open,
+html[data-theme="dark"] .km-nav.is-open {
+  backdrop-filter: none;
+  mix-blend-mode: normal;
+  background: transparent;
+}
+
 .km-mono-mark {
+  position: relative;
+  z-index: 2;
   display: inline-flex;
   align-items: center;
   gap: 0.65rem;
@@ -364,6 +373,8 @@ html[data-theme="dark"] .km-mark-node {
 }
 
 .km-nav-end {
+  position: relative;
+  z-index: 2;
   display: flex;
   align-items: center;
   gap: 1.1rem;
@@ -411,7 +422,7 @@ html[data-theme="dark"] .km-mark-node {
   position: fixed;
   inset: 0;
   top: 0;
-  z-index: 35;
+  z-index: 1;
   background: color-mix(in srgb, var(--bg) 94%, var(--haze));
   display: grid;
   place-items: center;
@@ -428,7 +439,7 @@ html[data-theme="dark"] .km-mark-node {
 
 .km-drawer-list a {
   font-family: var(--display);
-  font-size: clamp(2.4rem, 10vw, 4.4rem);
+  font-size: clamp(1.7rem, 6.5vw, 3.4rem);
   font-weight: 800;
   letter-spacing: 0.02em;
   text-transform: uppercase;
@@ -769,6 +780,38 @@ html[data-theme="dark"] .km-solid {
   transform: scale(1);
 }
 
+.km-preview-fallback {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 1.2rem;
+  text-align: center;
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 1.35rem;
+  background:
+    radial-gradient(circle at 20% 20%, color-mix(in srgb, var(--mint) 55%, transparent), transparent 55%),
+    var(--panel);
+  opacity: 0;
+}
+
+.km-preview-fallback.is-on {
+  opacity: 1;
+}
+
+.km-drawer-fallback {
+  display: grid;
+  place-items: center;
+  height: 140px;
+  margin: 2.4rem 0 1.2rem;
+  border-radius: 28px;
+  border: var(--hair) solid var(--line);
+  background: color-mix(in srgb, var(--mint) 28%, var(--panel));
+  font-family: var(--display);
+  font-weight: 700;
+}
+
 .km-row {
   width: 100%;
   display: flex;
@@ -907,6 +950,7 @@ html[data-theme="dark"] .km-new {
 /* ---------- labs / experience / about / contact ---------- */
 .km-labs,
 .km-exp,
+.km-skills,
 .km-about,
 .km-contact {
   padding: 0 var(--gutter) var(--band);
@@ -1085,9 +1129,22 @@ html[data-theme="dark"] .km-exp-item ul li::before {
   border-bottom: var(--hair) solid var(--mint);
 }
 
+.km-skill-groups {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  list-style: none;
+}
+
+.km-skill-groups h3 {
+  font-family: var(--display);
+  font-size: 1.15rem;
+  margin-bottom: 0.8rem;
+}
+
 .km-contact-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
   gap: 0.9rem;
 }
 
@@ -1122,6 +1179,7 @@ html[data-theme="dark"] .km-exp-item ul li::before {
   .km-work,
   .km-about,
   .km-labs-grid,
+  .km-skill-groups,
   .km-contact-grid {
     grid-template-columns: 1fr;
   }
