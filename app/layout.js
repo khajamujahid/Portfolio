@@ -25,7 +25,7 @@ const mono = IBM_Plex_Mono({
 export const metadata = {
   title: "Khaja Mujahiddin Mohammed — Agentic AI Engineer",
   description:
-    "Portfolio of Khaja Mujahiddin Mohammed, an agentic AI engineer in New Haven, CT. Generative AI, multi-agent workflows, RAG, Python, FastAPI, and Databricks. KMC store software.",
+    "Portfolio of Khaja Mujahiddin Mohammed, an agentic AI engineer in Queens, New York. Generative AI, multi-agent workflows, RAG, Python, FastAPI, and Databricks. KMC store software.",
   authors: [{ name: "Khaja Mujahiddin Mohammed" }],
   openGraph: {
     title: "Khaja Mujahiddin Mohammed",

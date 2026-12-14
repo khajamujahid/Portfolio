@@ -8,11 +8,11 @@ export default function About() {
       <div className="km-about-story">
         <p className="km-kicker">About</p>
         <h2 id="km-about-title" className="km-display">
-          New Haven, agents, and a compiler nickname
+          Queens, agents, and a compiler nickname
         </h2>
         <p>
-          I&apos;m Khaja Mujahiddin Mohammed, an agentic AI engineer in New Haven,
-          Connecticut. I ship multi-agent workflows, governed RAG pipelines, and
+          I&apos;m Khaja Mujahiddin Mohammed, an agentic AI engineer in Queens,
+          New York. I ship multi-agent workflows, governed RAG pipelines, and
           tool-calling services that stay tied to their sources.
         </p>
         <p>

@@ -86,23 +86,41 @@ export default function Projects() {
       </div>
 
       <ul className="km-rows">
-        {projects.map((item, i) => (
-          <li key={item.title}>
-            <button
-              type="button"
-              className="km-row"
-              onClick={(e) => open(i, e)}
+        {projects.map((item, i) => {
+          const live = item.links.find((link) => link.live);
+          return (
+            <li
+              key={item.title}
               onMouseEnter={() => setHover(i)}
               onFocus={() => setHover(i)}
             >
-              <span className="km-row-left">
-                <span className="km-row-title">{item.title}</span>
-                {item.isNew && <span className="km-new">new</span>}
-              </span>
-              <span className="km-row-cat">{item.category}</span>
-            </button>
-          </li>
-        ))}
+              <div className="km-row">
+                <button
+                  type="button"
+                  className="km-row-hit"
+                  onClick={(e) => open(i, e)}
+                >
+                  <span className="km-row-left">
+                    <span className="km-row-title">{item.title}</span>
+                    {item.isNew && <span className="km-new">new</span>}
+                  </span>
+                  <span className="km-row-cat">{item.category}</span>
+                </button>
+                {live && (
+                  <a
+                    className="km-live"
+                    href={live.url}
+                    target="_blank"
+                    rel="noreferrer"
+                    onClick={(e) => e.stopPropagation()}
+                  >
+                    Live <span aria-hidden="true">↗</span>
+                  </a>
+                )}
+              </div>
+            </li>
+          );
+        })}
       </ul>
 
       <AnimatePresence>

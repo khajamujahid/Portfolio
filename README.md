@@ -4,7 +4,7 @@
 
 M.S. Data Science, University of New Haven (Aug 2023 – May 2025) · New Haven, CT
 
-[Portfolio](https://portfolio-one-theta-71.vercel.app) · [LinkedIn](https://www.linkedin.com/in/khaja-muj-76b529410) · [GitHub](https://github.com/khajamujahid) · [Email](mailto:khajamujahiddin@gmail.com)
+[Portfolio](https://portfolio-one-theta-71.vercel.app) · [LinkedIn](https://www.linkedin.com/in/khaja-muj-76b529410) · [GitHub](https://github.com/khajamujahid) · [Email](mailto:muhammedshoaib835@gmail.com)
 
 ## Experience
 
